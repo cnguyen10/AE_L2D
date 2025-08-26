@@ -1,0 +1,2 @@
+This is an implementation of the following preprint:
+> Strong, Joshua, Pramit Saha, Yasin Ibrahim, Cheng Ouyang, and Alison Noble. "Expert-Agnostic Learning to Defer." *arXiv preprint arXiv:2502.10533* (2025).
